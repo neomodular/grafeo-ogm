@@ -26,6 +26,7 @@
 - [CLI](https://github.com/neomodular/grafeo-ogm#cli): `grafeo init`, `generate`, `db push`, `db seed`
 - [Testing Utilities](https://github.com/neomodular/grafeo-ogm#testing-utilities): compile-only OGM, `compile()`, `CypherAssert`, `Neo4jRecordFactory`, `SelectionSetFactory`
 - [Migration from @neo4j/graphql-ogm](https://github.com/neomodular/grafeo-ogm#migration-from-neo4jgraphql-ogm): steps and the deliberate differences
+- [Using the OGM on neo4j-driver 6](https://github.com/neomodular/grafeo-ogm/blob/main/docs/migrate-from-neo4j-graphql-ogm.md): the `ERESOLVE peer neo4j-driver@"^5.8.0" from @neo4j/graphql-ogm` and `No matching version found for @neo4j/graphql-ogm@6` errors, why they happen, and the options
 - [API Reference](https://github.com/neomodular/grafeo-ogm#api-reference): OGM, Model, InterfaceModel and generateTypes tables
 
 ## Examples

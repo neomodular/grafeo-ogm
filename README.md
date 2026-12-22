@@ -3129,6 +3129,8 @@ That is why the guard fails closed. It accepts a pattern only when it can prove 
 
 grafeo-ogm keeps the `@neo4j/graphql-ogm` API, so the switch starts with a dependency and an import change. Then check your code against the differences listed below ([What's the Same](#whats-the-same), [What Changed](#what-changed-under-the-hood), [`OR: []`](#deliberate-divergence-or--matches-nothing)) and the 2.x defaults that [strict mode](#strict-mode) changes, and adopt the new features at your own pace.
 
+> Hit `ERESOLVE … peer neo4j-driver@"^5.8.0" from @neo4j/graphql-ogm` or `No matching version found for @neo4j/graphql-ogm@6`? See [Using the OGM on neo4j-driver 6](docs/migrate-from-neo4j-graphql-ogm.md) for why it happens and your options.
+
 ### Step 1: Replace the dependency
 
 ```bash

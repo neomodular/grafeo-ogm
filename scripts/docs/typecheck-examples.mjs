@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// Type-check every ```ts / ```typescript block of README.md and llms-full.txt
+// Type-check every ```ts / ```typescript block of README.md, llms-full.txt and
+// the docs/ guides listed in DEFAULT_FILES
 // against src/ and against types generated from scripts/docs/examples/schema.graphql
 // by this repo's own generator.
 //
@@ -27,7 +28,11 @@ const { createJiti } = require('jiti');
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '..', '..');
 const EXAMPLES = path.join(HERE, 'examples');
-const DEFAULT_FILES = ['README.md', 'llms-full.txt'];
+const DEFAULT_FILES = [
+  'README.md',
+  'llms-full.txt',
+  'docs/migrate-from-neo4j-graphql-ogm.md',
+];
 
 const FENCE_OPEN = /^```(ts|typescript)\s*$/;
 const MARKER = /^<!--\s*typecheck:\s*(.*?)\s*-->\s*$/;
